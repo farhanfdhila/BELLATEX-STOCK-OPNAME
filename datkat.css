@@ -1,0 +1,168 @@
+/* General Body Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6; /* Warna latar belakang dashboard */
+    display: flex; /* Untuk memastikan sidebar dan konten berdampingan */
+    min-height: 100vh; /* Memastikan tinggi minimum halaman */
+}
+
+.dashboard-container {
+    display: flex;
+    width: 100%;
+}
+
+/* Sidebar Styles */
+.sidebar {
+    width: 250px;
+    background-color: #228463; /* Warna gelap untuk sidebar */
+    color: #f9f9f9; /* Warna teks di sidebar */
+    padding: 20px;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.1); /* Sedikit bayangan */
+    display: flex;
+    flex-direction: column;
+}
+
+.store-name {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 30px;
+    color: #bfe4c5; /* Warna nama toko yang menonjol */
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Sidebar Logo (jika digunakan) */
+.sidebar-logo {
+    max-width: 100px;
+    display: block;
+    margin: 0 auto 15px auto;
+}
+
+.menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu li {
+    margin-bottom: 10px;
+}
+
+.menu a {
+    display: block;
+    color: #ecf0f1;
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.menu a:hover {
+    background-color: #125e45; /* Warna hover */
+}
+
+.menu a.active {
+    background-color: #0ba270; /* Warna untuk menu aktif */
+    font-weight: bold;
+}
+
+/* Main Content Styles */
+.main-content {
+    flex-grow: 1; /* Mengisi sisa ruang yang tersedia */
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar {
+    background-color: #ffffff; /* Warna navbar */
+    padding: 20px 30px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    border-bottom: 1px solid #e0e0e0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    }
+
+.navbar h1 {
+    margin: 0;
+    font-size: 24px;
+    color: #333;
+}
+
+.content-area {
+    padding: 30px;
+    flex-grow: 1; /* Agar konten mengisi sisa ruang vertikal */
+}
+
+.content-area h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.content-area p {
+    line-height: 1.6;
+    color: #555;
+}
+
+.box {
+    background-color: #fff;
+    border-radius:1px solid #ccc;
+    padding: 15px;
+    box-sizing: border-box;
+    margin-bottom:10px 0 25px 0;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table tr {
+    height: 30px;
+}
+.table tr td {
+    padding: 5px 10px;
+}
+
+.btn-tambah {
+    display: inline-block;
+    background-color: #0ba270;
+    color: #fff;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.btn-tambah:hover {
+            background-color: #2d662f;
+}
+
+.btn-edit {
+    display: inline-block;
+    background-color: #097e57;
+    color: #fff;
+    padding: 5px 9px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-right: 12px;
+}
+.btn-edit:hover {
+    background-color: #125e45;
+}
+
+.btn-hapus {
+    display: inline-block;
+    background-color: #0ba270;
+    color: #fff;
+    padding: 5px 9px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.btn-hapus:hover {
+    background-color: #125e45;
+}
